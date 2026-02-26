@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kent Rebusit - Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #000000, #1a1a1a);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 60px auto;
+            padding: 50px;
+            background: #ffffff;
+            border-radius: 30px;
+            box-shadow: 0 30px 70px rgba(0,0,0,0.6);
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+
+        .profile-img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #d4af37; /* Gold */
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            transition: 0.4s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.08);
+        }
+
+        .header-text h1 {
+            font-size: 2.7em;
+            color: #000;
+        }
+
+        .subtitle {
+            color: #d4af37;
+            font-size: 1.2em;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+
+        section {
+            margin-bottom: 45px;
+        }
+
+        h2 {
+            font-size: 1.6em;
+            margin-bottom: 20px;
+            color: #000;
+            position: relative;
+        }
+
+        h2::after {
+            content: "";
+            width: 70px;
+            height: 4px;
+            background: #d4af37;
+            display: block;
+            margin-top: 8px;
+            border-radius: 10px;
+        }
+
+        p {
+            color: #555;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill-tag {
+            background: #000;
+            color: #d4af37;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 0.95em;
+            font-weight: 600;
+            transition: 0.3s;
+            border: 2px solid #d4af37;
+        }
+
+        .skill-tag:hover {
+            background: #d4af37;
+            color: #000;
+            transform: translateY(-5px);
+        }
+
+        .project-card {
+            padding: 30px;
+            border-radius: 25px;
+            background: #f9f9f9;
+            transition: 0.4s;
+            border-left: 6px solid #d4af37;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            color: #777;
+            font-size: 0.9em;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <img src="profile.jpg" alt="Kent Rebusit" class="profile-img">
+
+            <div class="header-text">
+                <h1>Kent Jamel Rebusit</h1>
+                <p class="subtitle">Bachelor of Science in Information Technology - 3rd Year</p>
+            </div>
+        </header>
+
+        <section>
+            <h2>Career Objective</h2>
+            <p>
+                To become professional and utilize my skills needed for the feild and exceed expectations.
+            </p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-tag">HTML</div>
+                <div class="skill-tag">CSS</div>
+                <div class="skill-tag">JavaScript</div>
+                <div class="skill-tag">Problem Solving</div>
+                <div class="skill-tag">UI Design</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="project-card">
+                <h3>Personal Portfolio Website</h3>
+            </div>
+        </section>
+
+        <section>
+            <h2>Contact Information</h2>
+            <div class="contact-info">
+                <div>Email: kentjamelrebusit@gmail.com</div>
+                <div>Phone: 09094843472</div>
+                <div>FB: Kent Rebusit</div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Kent Rebusit | Portfolio</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
